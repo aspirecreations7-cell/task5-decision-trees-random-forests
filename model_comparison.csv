@@ -1,0 +1,4 @@
+Model,Train Accuracy,Test Accuracy
+Decision Tree (full),1.0,0.7049180327868853
+Decision Tree (depth=4),0.9049586776859504,0.7868852459016393
+Random Forest,1.0,0.8360655737704918

@@ -1,0 +1,11 @@
+Fold,Model,Accuracy
+1,Decision Tree,0.7868852459016393
+2,Decision Tree,0.8688524590163934
+3,Decision Tree,0.7704918032786885
+4,Decision Tree,0.6833333333333333
+5,Decision Tree,0.7166666666666667
+1,Random Forest,0.819672131147541
+2,Random Forest,0.8852459016393442
+3,Random Forest,0.8360655737704918
+4,Random Forest,0.85
+5,Random Forest,0.8
